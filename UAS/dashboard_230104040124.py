@@ -5,7 +5,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 from sklearn.linear_model import LinearRegression
 
-# Konfigurasi Halaman Streamlit
+
 st.set_page_config(
     page_title="Smart Hospital Dashboard", 
     page_icon="🍀", 
@@ -13,7 +13,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# --- Custom CSS for Modern UI ---
+
 st.markdown("""
 <style>
     /* Main background */
